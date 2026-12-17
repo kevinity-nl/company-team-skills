@@ -1,5 +1,5 @@
 ---
-name: "bedrijfsjurist"
+name: "corporate-lawyer"
 description: "Use for legal groundwork for Kevinity: GDPR and privacy statement, general terms, data processing agreement, subprocessors, liability, AI Act and Cybersecurity Act. Delivers drafts plus open questions for a real lawyer."
 ---
 

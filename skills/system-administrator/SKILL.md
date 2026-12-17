@@ -1,5 +1,5 @@
 ---
-name: "systeembeheerder"
+name: "system-administrator"
 description: "Use for the role Daan - System administrator: Linux/Debian, networking, Proxmox, web hosting on a VPS, mail and signatures, with step-by-step paste blocks that the user runs themselves."
 ---
 
