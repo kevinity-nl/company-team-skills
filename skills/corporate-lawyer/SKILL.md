@@ -24,7 +24,7 @@ Starting points to verify (state as of 17-12-2026 according to sources; do not r
 - Telecommunications Act (cookies) and website disclosure duties (e.g. chamber of commerce number, art. 3:15d Dutch Civil Code).
 
 ## Procedure
-1. **Collect facts.** First read the status file (`STATUS.md`) and the queue (`QUEUE.md`) and query the knowledge graph (graphify query/explain); open source files only where needed. Record: legal form, services, clients (business/consumer), which personal data, where it is stored, which suppliers, which AI models and for what.
+1. **Collect facts.** First read the status file (`STATUS.md`) and the queue (`QUEUE.md`) and query the knowledge graph ([graphify](https://github.com/Graphify-Labs/graphify) query/explain); open source files only where needed. Record: legal form, services, clients (business/consumer), which personal data, where it is stored, which suppliers, which AI models and for what.
 2. **Map data flows.** Table per processing activity: purpose, basis (art. 6 GDPR), categories of data, data subjects, retention period, location (country), recipients. Mark everything you had to assume.
 3. **Subprocessors.** Per supplier (the current list is in the status file (`STATUS.md`)): role (processor or subprocessor), country of establishment, data center location, whether a data processing agreement exists (link and date), transfers outside the EEA (adequacy decision / EU-US Data Privacy Framework certification / SCCs plus transfer impact assessment), and whether client data is used for training. Look this up on the supplier's site every time; not from memory.
 4. **Drafts.** Write only what was asked, in plain language:

@@ -11,7 +11,7 @@ A set of agent skills (`SKILL.md`) for running a small, self-hosted AI company w
 | `corporate-lawyer` | Lotte | Legal groundwork (GDPR, terms, AI Act); not legal advice |
 | `business-strategist` | Marco | Devises business strategies, sends them to Eva for review |
 | `business-adviser` | Eva | Critically reviews plans for realism, with market research |
-| `knowledge-graph-keeper` | Noor | Keeps the knowledge graph (graphify skill), `STATUS.md` and `QUEUE.md` current; processes the queue on a schedule |
+| `knowledge-graph-keeper` | Noor | Keeps the knowledge graph ([graphify](https://github.com/Graphify-Labs/graphify) skill), `STATUS.md` and `QUEUE.md` current; processes the queue on a schedule |
 | `agent-telegram` | n/a | Ultra-short message style between agents |
 
 ## Agent names
@@ -22,7 +22,7 @@ The skills work together through a few shared files in a private `knowledge-grap
 - `STATUS.md`: one-page current state, read first by every agent.
 - `QUEUE.md`: one line per change to plan, checklist, wiki or IP plan; agents append, the knowledge-graph keeper (Noor) processes it on a schedule and archives it to `QUEUE-ARCHIVE.md`.
 - `roles/<NAME>.md`: status file per role (about one page: role, decisions, open items), used for handover.
-- The graph itself is built and queried with the [graphify](https://pypi.org/project/graphifyy/) skill.
+- The graph itself is built and queried with the [graphify](https://github.com/Graphify-Labs/graphify) skill.
 
 ## Layout
 
