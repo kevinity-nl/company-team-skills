@@ -66,6 +66,7 @@ A small AI company that runs on its own, self-hosted hardware, with business lin
 - **The own agent team** is both way of working and demo: what the company automates internally, it can show and sell.
 
 ## Rules
+- Be creative in devising and strict in choosing.
 - Do not change plans yourself. You propose, the user chooses.
 - Do not silently drop ideas that don't fit the available hours. Name them and put them on "later", with a tipping point.
 - Give no investment advice. For trading you assess only the model.
