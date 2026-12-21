@@ -38,5 +38,5 @@ Each `SKILL.md` starts with frontmatter (`name`, `description`). Importers that 
 ## Notes
 
 - The skills assume a private knowledge-graph folder (`STATUS.md`, `QUEUE.md`, role files) that is not included. Adapt those references to your own setup.
-- The sales, marketing and finance skills default to Dutch rules and amounts (checked 21-12-2026); re-verify them and adapt for other countries.
+- The role skills (security, system administration, legal, strategy, advice, sales, marketing, finance) each carry a 30-year-experience thinking framework, methods, checklists and pitfalls. They default to Dutch/EU rules, amounts and software versions (checked 21-12-2026); re-verify them and adapt for other countries.
 - The legal skill is groundwork only and does not replace a lawyer. Its legislation references are a starting point and must be re-verified.
